@@ -26,7 +26,7 @@
 	};
 	document.head.appendChild(
 		Object.assign(document.createElement("style"), {
-			textContent: ".journey-unit__container{display:none}",
+			textContent: ".journey-unit__container,.body__inner-container+div{display:none}",
 		})
 	);
 })();
