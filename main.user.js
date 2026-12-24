@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         连线查看更多
 // @namespace    https://github.com/gui-ying233/MoreFreeWired
-// @version      1.0.1
+// @version      1.0.2
 // @description  去除连线的订阅提示并显示更多内容（不一定能完全显示）
 // @author       鬼影233
 // @license      MITNC-1.0
